@@ -13,11 +13,15 @@
     "experiment": "node scripts/run-experiment.mjs",
     "summarize": "node scripts/summarize.mjs",
     "site": "node scripts/serve-site.mjs",
-    "build-site": "node scripts/build-site.mjs"
+    "build-site": "node scripts/build-site.mjs",
+    "demo": "node scripts/demo.mjs"
   },
   "license": "MIT",
   "devDependencies": {
     "cypress": "^16.1.1",
     "selenium-webdriver": "^4.50.0"
+  },
+  "bin": {
+    "latency-demo": "scripts/demo.mjs"
   }
 }

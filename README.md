@@ -62,6 +62,12 @@ Options: `npm run experiment -- --runs 3 --latencies 0,1000 --only cypress --hea
 Single suites: `npm run selenium -- explicit_wait 500 3`, `npm run cypress:open`.
 `GET /__latency?ms=500` sets the added latency by hand.
 
+## Live demo
+`npm run demo` (or, after `npm link` once in this repo, `latency-demo` from any folder) starts the app and
+backend, then runs four tests one by one in a visible Chrome — Cypress network wait, Selenium explicit wait,
+Cypress fixed wait, Selenium implicit wait — at 1500 ms latency, pausing after each. It doesn't change the
+results files. Options: `--latency 2000`, `--pause 6000`.
+
 ## Cite
 Dhekane, R. (2026). *An Empirical Comparison of Selenium and Cypress Synchronization Strategies Under
 Network Latency* [Code and dataset]. GitHub. https://github.com/Ritesh-Dhekane/selenium-vs-cypress-latency
